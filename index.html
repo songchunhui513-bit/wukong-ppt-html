@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 智能助手工具调研</title>
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/base.css">
+<link rel="stylesheet" href="assets/themes/tokyo-night.css" id="theme-link">
+<link rel="stylesheet" href="assets/animations/animations.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="tpl-research" data-themes="tokyo-night,dracula,nord">
+<div class="deck">
+
+  <!-- ===== 1. COVER ===== -->
+  <section class="slide is-active">
+    <div class="rs-ambient"><div class="rs-orb rs-orb-1"></div><div class="rs-orb rs-orb-2"></div><div class="rs-orb rs-orb-3"></div></div>
+    <div class="rs-scanlines"></div>
+    <!-- Starfield 3D FX -->
+    <div data-fx="starfield" class="rs-fx" style="opacity:.45"></div>
+    <div class="rs-snum">01 / 10</div>
+    <div style="margin-top:auto">
+      <p class="rs-kicker" data-anim="typewriter">Industry Research · 2026</p>
+      <h1 class="rs-h1" style="font-size:80px" data-anim="perspective-zoom">
+        <span class="rs-neon">AI 智能助手</span><br>
+        <span style="font-size:52px;color:var(--rs-ink2)" data-anim="blur-in">工具调研报告</span>
+      </h1>
+      <p class="rs-lede" style="margin-top:20px" data-anim="shimmer-sweep">
+        交易平台 AI 应用全景扫描 —— <span class="rs-amber">从投研助手到 AI Agent，从行业标配到新兴趋势。</span>
+      </p>
+      <div style="margin-top:28px" data-anim="stagger-list">
+        <span class="rs-tag rs-tag-blue">Binance</span>
+        <span class="rs-tag rs-tag-blue">OKX</span>
+        <span class="rs-tag rs-tag-blue">Bitget</span>
+        <span class="rs-tag rs-tag-amber">富途牛牛</span>
+        <span class="rs-tag rs-tag-amber">老虎证券</span>
+      </div>
+    </div>
+    <div class="rs-progress" style="width:10%"></div>
+    <div class="notes">大家好，今天分享的是交易平台 AI 智能助手工具的调研报告。覆盖 Binance、OKX、Bitget、富途、老虎五大平台，从投研助手到 AI Agent，从用户反馈到专家洞察。</div>
+  </section>
+
+  <!-- ===== 2. OVERVIEW ===== -->
+  <section class="slide">
+    <div class="rs-ambient"><div class="rs-orb rs-orb-2"></div></div>
+    <div class="rs-scanlines"></div>
+    <!-- Orbit ring FX -->
+    <div data-fx="orbit-ring" class="rs-fx" style="opacity:.2"></div>
+    <div class="rs-snum">02 / 10</div>
+    <div style="margin:auto 0">
+      <p class="rs-kicker" data-anim="typewriter">Landscape</p>
+      <h1 class="rs-h1" style="font-size:64px" data-anim="rise-in">
+        三大应用方向，<span class="rs-grad">两大阵营</span>
+      </h1>
+      <div class="rs-grid-3" style="margin-top:36px">
+        <div class="rs-card rs-card-blue" data-anim="fade-up">
+          <div class="rs-lbl">方向 01 · 新兴趋势</div>
+          <h3 style="margin:8px 0;color:var(--rs-blue)" data-anim="neon-glow">AI Agent</h3>
+          <p class="rs-dim" style="font-size:14px;line-height:1.6">面向开发者 / 高阶交易者。通过多轮对话实现行情分析、交易下单、管理订单。Binance、OKX、Bitget 已上线。</p>
+        </div>
+        <div class="rs-card rs-card-amber" data-anim="fade-left">
+          <div class="rs-lbl">方向 02 · 行业标配</div>
+          <h3 style="margin:8px 0;color:var(--rs-amber)" data-anim="neon-glow">AI 投研助手</h3>
+          <p class="rs-dim" style="font-size:14px;line-height:1.6">面向普通用户。基于大模型+微调，自然语言提问快速了解代币/股票。券商平台用户感知极强。</p>
+        </div>
+        <div class="rs-card rs-card-purple" data-anim="fade-right">
+          <div class="rs-lbl">方向 03 · 辅助场景</div>
+          <h3 style="margin:8px 0;color:var(--rs-purple)" data-anim="neon-glow">风控 / 客服 / 策略</h3>
+          <p class="rs-dim" style="font-size:14px;line-height:1.6">AI 风控降本 20%、客服机器人（用户反馈负面）、AI 策略机器人（用户保持怀疑）。</p>
+        </div>
+      </div>
+    </div>
+    <div class="rs-progress" style="width:20%"></div>
+    <div class="notes">目前 AI 在交易平台的应用主要有三大方向：面向高阶用户的 AI Agent、面向普通用户的投研助手、以及风控客服等辅助场景。其中投研已是行业标配，Agent 是大趋势但仍在早期。</div>
+  </section>
+
+  <!-- ===== 3. AI AGENT ===== -->
+  <section class="slide">
+    <div class="rs-ambient"><div class="rs-orb rs-orb-1"></div><div class="rs-orb rs-orb-3"></div></div>
+    <div class="rs-scanlines"></div>
+    <div data-fx="neural-net" class="rs-fx" style="opacity:.25"></div>
+    <div class="rs-snum">03 / 10</div>
+    <div style="margin:auto 0">
+      <p class="rs-kicker" data-anim="fade-up">Emerging Trend</p>
+      <h1 class="rs-h1" style="font-size:64px" data-anim="glitch-in">
+        AI Agent<br><span class="rs-blue">交易助手的下一个形态</span>
+      </h1>
+      <div class="rs-grid-2" style="margin-top:28px">
+        <div class="rs-card" data-anim="fade-up">
+          <div class="rs-lbl">核心能力</div>
+          <p class="rs-dim" style="font-size:14px;line-height:1.7">
+            • 多轮对话交互实现行情分析<br>
+            • 交易下单、管理订单、访问账户<br>
+            • 调用 Skills 和 API 接口完成复杂任务<br>
+            • 覆盖衍生品、保证金、资产管理等
+          </p>
+        </div>
+        <div class="rs-card" data-anim="fade-up">
+          <div class="rs-lbl">用户反馈</div>
+          <p class="rs-dim" style="font-size:14px;line-height:1.7">
+            • 功能很新（2026年3月上线），感知不强<br>
+            • 观望情绪重，对安全性有担忧<br>
+            • 认知：AI 能在「研究、风控、复盘」提供价值<br>
+            • 但<strong style="color:var(--rs-amber)">最终下单和风险决策仍要靠自己</strong>
+          </p>
+        </div>
+      </div>
+      <div class="rs-card rs-card-blue" style="margin-top:20px" data-anim="fade-up">
+        <div class="rs-lbl">// binance-insight</div>
+        <p style="font-size:15px;line-height:1.6">定位：为有经验交易者提供<strong style="color:var(--rs-blue)">基础增值服务</strong>，通过提高交易频次和交易额驱动收入。内部目标：带动 FTT 提升 <strong style="color:var(--rs-amber)">~10%</strong>，渗透率 <strong style="color:var(--rs-amber)">30%</strong>，日均使用 <strong style="color:var(--rs-amber)">≥2 次</strong>。</p>
+      </div>
+    </div>
+    <div class="rs-progress" style="width:30%"></div>
+    <div class="notes">AI Agent 是今年3月刚上线的新功能，Binance、OKX、Bitget 都已推出。用户反馈属于观望状态，对安全性有顾虑。Binance 的内部目标是带动 FTT 提升约 10%，渗透率做到 30%。</div>
+  </section>
+
+  <!-- ===== 4. AI 投研助手 ===== -->
+  <section class="slide">
+    <div class="rs-ambient"><div class="rs-orb rs-orb-2"></div></div>
+    <div class="rs-scanlines"></div>
+    <div data-fx="data-stream" class="rs-fx" style="opacity:.12"></div>
+    <div class="rs-snum">04 / 10</div>
+    <div>
+      <p class="rs-kicker" data-anim="fade-up">Industry Standard</p>
+      <h2 class="rs-h2" data-anim="rise-in">AI 投研助手 · <span class="rs-neon">行业共识与标配</span></h2>
+      <p class="rs-lede" style="margin-bottom:24px" data-anim="fade-up">基于大模型+微调，通过自然语言提问，快速了解代币/股票相关内容。</p>
+      <div class="rs-grid-3" style="margin-top:24px">
+        <div class="rs-card rs-card-amber" data-anim="fade-up">
+          <div class="rs-lbl">本质</div>
+          <p class="rs-dim" style="font-size:14px;line-height:1.6">辅助研究工具。减少用户手动外部搜索，定位偏"决策辅助"。</p>
+        </div>
+        <div class="rs-card rs-card-green" data-anim="fade-up">
+          <div class="rs-lbl">用户反馈</div>
+          <p class="rs-dim" style="font-size:14px;line-height:1.6">偏正向。帮助「节省时间、提高效率、筛选机会」，大幅降低新项目研究门槛。</p>
+        </div>
+        <div class="rs-card rs-card-red" data-anim="fade-up">
+          <div class="rs-lbl">不足之处</div>
+          <p class="rs-dim" style="font-size:14px;line-height:1.6">建议偏保守、偏模糊，实际决策价值有限。需要模型 Fine-tuning 和多模型验证。</p>
+        </div>
+      </div>
+      <div class="rs-card" style="margin-top:20px" data-anim="fade-up">
+        <div class="rs-lbl">// binance-metrics</div>
+        <p style="font-size:15px;line-height:1.6">渗透率约 <strong style="color:var(--rs-amber)">35%</strong>（内部属于高频刚需水平）。定位：提升日活和使用率，为后续打通「投研→交易」闭环做铺垫。</p>
+      </div>
+    </div>
+    <div class="rs-progress" style="width:40%"></div>
+    <div class="notes">投研助手是目前最成熟的 AI 应用场景，用户反馈偏正向。主要问题是建议偏保守模糊。Binance 的渗透率已达 35%，属于高频刚需水平。</div>
+  </section>
+
+  <!-- ===== 5. 平台对比矩阵 ===== -->
+  <section class="slide">
+    <div class="rs-ambient"><div class="rs-orb rs-orb-1"></div><div class="rs-orb rs-orb-2"></div></div>
+    <div class="rs-scanlines"></div>
+    <!-- Knowledge graph FX -->
+    <div data-fx="knowledge-graph" class="rs-fx" style="opacity:.1"></div>
+    <div class="rs-snum">05 / 10</div>
+    <div>
+      <p class="rs-kicker" data-anim="typewriter">Platform Matrix</p>
+      <h2 class="rs-h2" data-anim="rise-in">五大平台 · <span class="rs-neon">AI 能力全景</span></h2>
+      <div style="margin-top:24px;overflow-x:auto" data-anim="spotlight">
+        <table class="rs-table">
+          <thead>
+            <tr><th>平台</th><th>AI 投研</th><th>AI Agent</th><th>策略机器人</th><th>客服 AI</th><th>核心亮点</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong style="color:var(--rs-ink)">Binance</strong></td>
+              <td class="rs-check">✓ BiBi AI</td>
+              <td class="rs-check">✓ 11 Skills</td>
+              <td class="rs-check">✓</td>
+              <td class="rs-cross">✗ 负面</td>
+              <td>渗透率 35%，目标 FTT +10%</td>
+            </tr>
+            <tr>
+              <td><strong style="color:var(--rs-ink)">OKX</strong></td>
+              <td class="rs-check">✓</td>
+              <td class="rs-check">✓ OnchainOS</td>
+              <td class="rs-check">✓ AI Bot</td>
+              <td class="rs-cross">✗ 负面</td>
+              <td>链上+CEX 无缝切换</td>
+            </tr>
+            <tr>
+              <td><strong style="color:var(--rs-ink)">Bitget</strong></td>
+              <td class="rs-check">✓</td>
+              <td class="rs-check">✓ GetAgent</td>
+              <td class="rs-check">✓ 一键跟单</td>
+              <td class="rs-warn">△</td>
+              <td>研究→下单→持仓一站式闭环</td>
+            </tr>
+            <tr>
+              <td><strong style="color:var(--rs-ink)">富途牛牛</strong></td>
+              <td class="rs-check">✓ 牛牛AI</td>
+              <td class="rs-warn">△ 即将推出</td>
+              <td class="rs-warn">△ 部分市场</td>
+              <td class="rs-check">✓</td>
+              <td>选股逻辑透明，用户感知最强</td>
+            </tr>
+            <tr>
+              <td><strong style="color:var(--rs-ink)">老虎证券</strong></td>
+              <td class="rs-check">✓ Tiger AI</td>
+              <td class="rs-cross">✗ NA</td>
+              <td class="rs-cross">✗</td>
+              <td class="rs-check">✓</td>
+              <td>类似富途，功能完整</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <div class="rs-progress" style="width:50%"></div>
+    <div class="notes">五大平台对比：Web3 交易所（Binance/OKX/Bitget）在 AI Agent 上领先，券商平台（富途/老虎）在投研助手体验上更好。富途即将推出 AI Agent，值得持续关注。</div>
+  </section>
+
+  <!-- ===== 6. 专家访谈结论 ===== -->
+  <section class="slide">
+    <div class="rs-ambient"><div class="rs-orb rs-orb-3"></div></div>
+    <div class="rs-scanlines"></div>
+    <div data-fx="gradient-blob" class="rs-fx" style="opacity:.15"></div>
+    <div class="rs-snum">06 / 10</div>
+    <div>
+      <p class="rs-kicker" data-anim="typewriter">Expert Interview</p>
+      <h2 class="rs-h2" data-anim="rise-in">专家访谈 · <span class="rs-neon">五大核心结论</span></h2>
+      <div style="margin-top:28px">
+        <div class="rs-card" style="margin-bottom:14px" data-anim="fade-up">
+          <div class="rs-lbl">01 · 战略定位</div>
+          <p style="font-size:15px;line-height:1.6">Binance 将 AI 作为<strong style="color:var(--rs-blue)">基础增值服务</strong>，目的是驱动交易收入，而非直接收 AI 订阅费。当前 9.99 美元/月只是形式，真正看的是间接转化。</p>
+        </div>
+        <div class="rs-card" style="margin-bottom:14px" data-anim="fade-up">
+          <div class="rs-lbl">02 · 核心指标</div>
+          <p style="font-size:15px;line-height:1.6">最核心指标是<strong style="color:var(--rs-amber)">渗透率</strong>，不是 ROI。DAU 2000万，投研助手渗透率 35%（高频刚需），Agent 目标 30%。</p>
+        </div>
+        <div class="rs-card" style="margin-bottom:14px" data-anim="fade-up">
+          <div class="rs-lbl">03 · 核心场景</div>
+          <p style="font-size:15px;line-height:1.6">现阶段最核心场景是「<strong style="color:var(--rs-cyan)">交易辅助/Agent</strong>」和「<strong style="color:var(--rs-cyan)">投研助手</strong>」。Agent 3月刚公测，仍处于早期。</p>
+        </div>
+        <div class="rs-card" style="margin-bottom:14px" data-anim="fade-up">
+          <div class="rs-lbl">04 · 最大门槛</div>
+          <p style="font-size:15px;line-height:1.6">最大门槛不是用户需求，而是<strong style="color:var(--rs-red)">安全性、准确性和稳定性</strong>。单独账户+本地密钥+限额确认比多给策略建议更重要。</p>
+        </div>
+        <div class="rs-card" data-anim="fade-up">
+          <div class="rs-lbl">05 · 内部提效</div>
+          <p style="font-size:15px;line-height:1.6">AI 在风控和审核方面已产生明确价值，帮助相关人工人力 HC 减少约 <strong style="color:var(--rs-green)">20%</strong>。AI 团队约 50 人。</p>
+        </div>
+      </div>
+    </div>
+    <div class="rs-progress" style="width:60%"></div>
+    <div class="notes">专家访谈的五大核心结论：AI 是增值服务而非独立产品，核心指标是渗透率，最大门槛是安全性和稳定性，风控提效已见成效。</div>
+  </section>
+
+  <!-- ===== 7. 关键数据 ===== -->
+  <section class="slide">
+    <div class="rs-ambient"><div class="rs-orb rs-orb-1"></div><div class="rs-orb rs-orb-2"></div></div>
+    <div class="rs-scanlines"></div>
+    <!-- Counter explosion FX -->
+    <div data-fx="counter-explosion" class="rs-fx" style="opacity:.25"></div>
+    <div class="rs-snum">07 / 10</div>
+    <div style="margin:auto 0;text-align:center">
+      <p class="rs-kicker" data-anim="fade-up">Key Metrics</p>
+      <h2 class="rs-h2" data-anim="rise-in"><span class="rs-neon">数据不说谎</span></h2>
+      <div class="rs-grid-4" style="margin-top:40px">
+        <div data-anim="zoom-pop">
+          <div class="rs-big rs-grad" data-anim="counter-up" data-to="35">0</div>
+          <p style="color:var(--rs-ink2);margin-top:8px">%</p>
+          <p style="font-size:13px;color:var(--rs-ink3)">投研助手渗透率</p>
+          <p style="font-size:12px;color:var(--rs-green)">高频刚需水平</p>
+        </div>
+        <div data-anim="zoom-pop">
+          <div class="rs-big rs-grad" style="color:var(--rs-amber)" data-anim="counter-up" data-to="30">0</div>
+          <p style="color:var(--rs-ink2);margin-top:8px">%</p>
+          <p style="font-size:13px;color:var(--rs-ink3)">AI Agent 目标渗透率</p>
+          <p style="font-size:12px;color:var(--rs-amber)">内部预期</p>
+        </div>
+        <div data-anim="zoom-pop">
+          <div class="rs-big rs-grad" style="color:var(--rs-blue)" data-anim="counter-up" data-to="10">0</div>
+          <p style="color:var(--rs-ink2);margin-top:8px">%</p>
+          <p style="font-size:13px;color:var(--rs-ink3)">FTT 提升目标</p>
+          <p style="font-size:12px;color:var(--rs-blue)">Agent 驱动</p>
+        </div>
+        <div data-anim="zoom-pop">
+          <div class="rs-big rs-grad" style="color:var(--rs-green)" data-anim="counter-up" data-to="20">0</div>
+          <p style="color:var(--rs-ink2);margin-top:8px">%</p>
+          <p style="font-size:13px;color:var(--rs-ink3)">风控人力减少</p>
+          <p style="font-size:12px;color:var(--rs-green)">AI 提效</p>
+        </div>
+      </div>
+      <div class="rs-card" style="margin-top:36px;display:inline-block;padding:16px 32px" data-anim="fade-up">
+        <span style="font-size:16px">Binance DAU <strong style="color:var(--rs-blue)">2000 万</strong>（全球口径）· AI 团队约 <strong style="color:var(--rs-blue)">50 人</strong> · 投研团队 AI 占比 <strong style="color:var(--rs-blue)">1/3</strong></span>
+      </div>
+    </div>
+    <div class="rs-progress" style="width:70%"></div>
+    <div class="notes">关键数据：投研助手渗透率 35%，Agent 目标 30%，FTT 提升目标 10%，风控人力减少 20%。Binance DAU 2000 万，AI 团队 50 人。</div>
+  </section>
+
+  <!-- ===== 8. 用户反馈洞察 ===== -->
+  <section class="slide">
+    <div class="rs-ambient"><div class="rs-orb rs-orb-2"></div><div class="rs-orb rs-orb-3"></div></div>
+    <div class="rs-scanlines"></div>
+    <!-- Magnetic field FX -->
+    <div data-fx="magnetic-field" class="rs-fx" style="opacity:.12"></div>
+    <div class="rs-snum">08 / 10</div>
+    <div style="margin:auto 0">
+      <p class="rs-kicker" data-anim="typewriter">User Insights</p>
+      <h2 class="rs-h2" data-anim="rise-in">用户反馈 · <span class="rs-neon">三类声音</span></h2>
+      <div class="rs-grid-3" style="margin-top:32px">
+        <div class="rs-card rs-card-green" data-anim="fade-left">
+          <div class="rs-lbl" style="color:var(--rs-green)">positive · 投研助手</div>
+          <p style="font-size:14px;line-height:1.7;margin-top:8px">
+            「节省时间、提高效率、便于筛选机会」<br><br>
+            富途用户：AI 选股逻辑很透明，会告诉你为什么选这只股票，而不是给黑箱结果。
+          </p>
+        </div>
+        <div class="rs-card rs-card-amber" data-anim="zoom-pop">
+          <div class="rs-lbl" style="color:var(--rs-amber)">neutral · ai agent</div>
+          <p style="font-size:14px;line-height:1.7;margin-top:8px">
+            「期待但观望」<br><br>
+            用户认可 AI 能在研究、风控、复盘提供价值，但最终下单和风险决策仍要靠自己。对安全性有担忧。
+          </p>
+        </div>
+        <div class="rs-card rs-card-red" data-anim="fade-right">
+          <div class="rs-lbl" style="color:var(--rs-red)">negative · 客服 ai</div>
+          <p style="font-size:14px;line-height:1.7;margin-top:8px">
+            「回答模板化、敷衍」<br><br>
+            标准问题/简单排障有用，但复杂问题（KYC、出金、账户冻结）用户更在意能否快速转人工。
+          </p>
+        </div>
+      </div>
+    </div>
+    <div class="rs-progress" style="width:80%"></div>
+    <div class="notes">用户反馈分为三类：投研助手偏正向，AI Agent 偏观望，客服 AI 偏负面。核心洞察：用户需要透明度和控制感，而不是黑箱结果。</div>
+  </section>
+
+  <!-- ===== 9. 趋势展望 ===== -->
+  <section class="slide">
+    <div class="rs-ambient"><div class="rs-orb rs-orb-1"></div></div>
+    <div class="rs-scanlines"></div>
+    <div data-fx="orbit-ring" class="rs-fx" style="opacity:.15"></div>
+    <div class="rs-snum">09 / 10</div>
+    <div style="margin:auto 0">
+      <p class="rs-kicker" data-anim="fade-up">Outlook</p>
+      <h1 class="rs-h1" style="font-size:64px" data-anim="rise-in">
+        未来趋势<br><span class="rs-grad">安全性是最大门槛</span>
+      </h1>
+      <div class="rs-grid-2" style="margin-top:32px">
+        <div class="rs-card" data-anim="fade-up">
+          <div class="rs-lbl">short-term · 6-12m</div>
+          <p style="font-size:15px;line-height:1.7">
+            • 投研助手继续成为标配，渗透率向 <strong style="color:var(--rs-amber)">50%</strong> 迈进<br>
+            • Agent 从「辅助下单」进化到「策略执行」<br>
+            • 富途、老虎等券商平台跟进 Agent 功能<br>
+            • 多模型交互验证成为投研助手的标准配置
+          </p>
+        </div>
+        <div class="rs-card" data-anim="fade-up">
+          <div class="rs-lbl">long-term · 2-3y</div>
+          <p style="font-size:15px;line-height:1.7">
+            • 「投研→交易」闭环完全打通<br>
+            • 隔离子账户 + 本地密钥 + 限额确认成为安全标准<br>
+            • AI 风控从降本转向<strong style="color:var(--rs-blue)">主动防御</strong><br>
+            • 语音交互、复杂任务执行准确率大幅提升
+          </p>
+        </div>
+      </div>
+      <div class="rs-quote" style="margin-top:24px" data-anim="fade-up">
+        "对于交易平台来说，AI 是否'有用'，不只取决于它能不能给建议，更取决于它能不能让用户放心用。"
+      </div>
+    </div>
+    <div class="rs-progress" style="width:90%"></div>
+    <div class="notes">未来趋势：短期内投研助手继续普及，Agent 能力进化。长期看安全性设计（隔离账户、本地密钥、限额确认）将成为核心竞争壁垒。</div>
+  </section>
+
+  <!-- ===== 10. THANKS ===== -->
+  <section class="slide">
+    <div class="rs-ambient"><div class="rs-orb rs-orb-1"></div><div class="rs-orb rs-orb-2"></div><div class="rs-orb rs-orb-3"></div></div>
+    <div class="rs-scanlines"></div>
+    <!-- Confetti cannon FX -->
+    <div data-fx="confetti-cannon" class="rs-fx" style="opacity:.4"></div>
+    <div class="rs-snum">10 / 10</div>
+    <div style="margin:auto 0;text-align:center">
+      <h1 class="rs-big rs-neon" style="font-size:160px" data-anim="perspective-zoom">Thanks.</h1>
+      <p class="rs-lede" style="margin:24px auto 0;max-width:600px" data-anim="rise-in">
+        AI 智能助手工具调研 · 2026<br>
+        数据来源：平台公开信息、社区反馈、专家访谈
+      </p>
+      <div style="margin-top:32px" data-anim="fade-up">
+        <span class="rs-tag rs-tag-blue">#AI-Agent</span>
+        <span class="rs-tag rs-tag-amber">#投研助手</span>
+        <span class="rs-tag rs-tag-green">#Fintech</span>
+        <span class="rs-tag rs-tag-purple">#交易平台</span>
+      </div>
+    </div>
+    <div class="rs-progress" style="width:100%"></div>
+    <div class="notes">感谢聆听。这份报告基于平台公开信息、社区反馈（Reddit、X、Trustpilot）和专家访谈整理而成。如有问题欢迎交流。</div>
+  </section>
+
+</div>
+
+<script src="assets/animations/fx-runtime.js"></script>
+<script src="assets/runtime.js"></script>
+
+<script>
+(function(){
+  'use strict';
+  function animateCounters(slide){
+    const counters = slide.querySelectorAll('[data-anim="counter-up"]');
+    counters.forEach(function(el){
+      const target = parseInt(el.getAttribute('data-to'), 10);
+      if (!target) return;
+      const dur = 1500;
+      const start = performance.now();
+      function tick(now){
+        const p = Math.min((now - start) / dur, 1);
+        const eased = 1 - Math.pow(1 - p, 3);
+        el.textContent = Math.round(eased * target);
+        if (p < 1) requestAnimationFrame(tick);
+      }
+      requestAnimationFrame(tick);
+    });
+  }
+  const slides = document.querySelectorAll('.slide');
+  slides.forEach(function(sl){
+    const mo = new MutationObserver(function(muts){
+      for (var i = 0; i < muts.length; i++){
+        if (muts[i].attributeName === 'class'){
+          if (sl.classList.contains('is-active')){
+            animateCounters(sl);
+          }
+        }
+      }
+    });
+    mo.observe(sl, { attributes: true, attributeFilter: ['class'] });
+  });
+})();
+</script>
+</body>
+</html>
